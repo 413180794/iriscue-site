@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>提词 · IrisCue — 灵动岛贴镜与离线语音跟读提词器</title>
+  <meta name="description" content="提词 · IrisCue — 为 iPhone 打造的离线语音跟读三合一提词器。灵动岛贴镜无水印录像、跨 App 画中画悬浮与分光镜提词板，零服务器、零广告。">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="iriscue.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="主导航">
+      <a class="brand" href="index.html"><img src="icon.png" width="30" height="30" alt="">提词 · IrisCue</a>
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="support.html">技术支持</a>
+      <a href="privacy.html">隐私政策</a>
+      <details class="lang-menu">
+        <summary aria-label="切换语言">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          简体中文
+        </summary>
+        <div class="lang-popover">
+          <a href="index.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+          <a href="zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="en/index.html" lang="en" hreflang="en">English</a>
+          <a href="ja/index.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main class="home">
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>为 iPhone 而作 · iOS 17+ 原生三合一提词器</span>
+      <h1>凝视镜头，字随声动。</h1>
+      <p>像一盏安静的台灯。灵动岛贴镜光学提词窗、本机端侧离线语音跟读、跨 App 画中画悬浮与专业分光镜提词板——无服务器、无账号、无广告、无水印。</p>
+      <div class="actions">
+        <a class="btn-primary" href="#modes">探索三合一体验</a>
+        <a class="btn-secondary" href="#pricing">免费与 Pro 订阅方案 ›</a>
+      </div>
+    </div>
+    <p class="fine">免费版永久无广告、无水印、不限文稿数量与字数，支持 1080p 匀速提词录像。</p>
+
+    <section id="modes" class="stage-wrap" aria-label="核心场景预览">
+      <div class="scene-tabs" role="tablist" aria-label="提词场景切换">
+        <button class="scene-tab" type="button" role="tab" aria-selected="true" data-scene="viewfinder">贴镜离线跟读</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="pip">PiP 跨 App 悬浮</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="board">分光镜提词板</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="library">晨雾文稿库</button>
+      </div>
+
+      <div class="scene-panel" data-scene="viewfinder" role="tabpanel">
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen darkroom">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="optical-glass" data-active-vstate="follow">
+                <span class="state-chip">语音跟读</span>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">大家好，今天只聊一件事，</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">看着镜头，从容把</span><span class="tp-cursor">话</span>说完，</div>
+                  <div class="tp-line-next">停顿呼吸时，台词会安静等你。</div>
+                </div>
+              </div>
+              <div class="vf-hud-row">
+                <span class="rec-badge"><span class="rec-dot"></span>REC 01:24</span>
+                <span class="res-badge">4K · 30</span>
+              </div>
+            </div>
+            <div class="vf-bottom">
+              <div class="mic-bars">
+                <span style="height:5px"></span><span style="height:10px"></span><span style="height:15px"></span><span style="height:18px"></span><span style="height:13px"></span><span style="height:16px"></span><span style="height:9px"></span><span style="height:6px"></span>
+              </div>
+              <div class="vf-controls">
+                <span class="vf-pill-btn">Aa</span>
+                <span class="shutter-ring"><span class="shutter-core"></span></span>
+                <span class="vf-pill-btn">↺</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">取景器 · 灵动岛贴镜光学窗</span>
+          <h3>紧贴前置镜头，眼神自然不飘忽。</h3>
+          <p>磨砂光学玻璃提词窗紧贴灵动岛正下方，每次聚焦呈现三行（上一行渐隐、当前字翡翠绿高亮、下一行柔和预告），无水印原片直存系统相册。</p>
+          <ul class="scene-points">
+            <li>本机离线语音对齐：不联网、不上传音频，开口即滚、停顿即停。</li>
+            <li>即兴发挥与重念回锁：脱稿插话稳锁当前行，重念上一句自动平滑回锁句首。</li>
+            <li>点击下方状态体验提词窗实时反馈：</li>
+          </ul>
+          <div class="vstate-bar" role="group" aria-label="语音跟读状态预览">
+            <button class="vstate-btn" type="button" aria-pressed="true" data-vstate="follow" data-chip-label="语音跟读">语音跟读</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="hover" data-chip-label="即兴悬停 · 词不乱跳">即兴悬停</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="relock" data-chip-label="回锁对齐中">重念回锁</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="manual" data-chip-label="手动接管">手动接管</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="pip" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen pip-host-bg">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="pip-window">
+                <div class="pip-bar"><span>◉ 提词 · 悬浮</span><span>⏸ · ↺</span></div>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">第一点，先把核心结论摆在前面，</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">在直播与会议里</span><span class="tp-cursor">自</span>然看词，</div>
+                  <div class="tp-line-next">窗口可自由拖动贴近前置镜头。</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <span class="pip-host-tag">跨 App 全局置顶画中画</span>
+              <div class="pip-host-note">切出到直播应用、视频会议或 iPhone 系统原相机，暗房高对比悬浮小窗始终保留在最上层。</div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">跨应用 · 原生画中画悬浮</span>
+          <h3>切到直播、视频会议或系统相机，照样贴镜看词。</h3>
+          <p>基于 iOS 原生画中画渲染管线实时绘制高对比度暗房提词帧，无需录屏黑科技，不遮挡宿主应用核心操作。</p>
+          <ul class="scene-points">
+            <li>支持单指拖动贴近摄像头、双指捏合缩放与边缘临时折叠隐藏。</li>
+            <li>悬浮窗内直接支持播放/暂停与快退重念控制。</li>
+            <li>后台音频未被独占时可持续语音跟读，直播独占麦克风时自动平滑匀速提词。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="board" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen board-screen">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="board-toolbar">
+                <span class="board-chip">48–96pt 大字</span>
+                <span class="board-chip">蓝牙键盘遥控</span>
+              </div>
+            </div>
+            <div class="board-stage">
+              灯光亮起时，<br>只管按自己的节奏开口。
+            </div>
+            <div class="board-foot">操作按钮保持正向可读 · 仅文字舞台光学翻转</div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">独立提词板 · 专业分光镜模式</span>
+          <h3>暗房纯黑超大字，一键适配物理分光镜。</h3>
+          <p>专为中远距离口播与 45° 光学分光镜（Beamsplitter）硬件设计。开启镜像时仅翻转文字舞台，顶部与底部控制栏始终正向清晰。</p>
+          <ul class="scene-points">
+            <li>支持水平镜像（分光镜反射还原）与垂直翻转（设备倒置安放）。</li>
+            <li>原生兼容蓝牙键盘与翻页器：空格键启停、上下方向键翻行、加减键调速。</li>
+            <li>点击右侧按钮预览分光镜文字镜像效果：</li>
+          </ul>
+          <div class="vstate-bar">
+            <button class="vstate-btn" type="button" aria-pressed="false" data-mirror-toggle>切换水平镜像预览</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="library" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen mist">
+            <div>
+              <div class="lib-head">
+                <strong>文稿</strong>
+                <span class="lib-sync">iCloud 已同步</span>
+              </div>
+              <div class="lib-clip">
+                剪贴板中有待导入文本
+                <small>点击一键建稿并按语义自动断行</small>
+              </div>
+              <div class="lib-card active">
+                <div class="lib-card-title">年度产品发布口播稿</div>
+                <div class="lib-card-meta">620 字 · 约 3 分 20 秒 · 中文</div>
+              </div>
+              <div class="lib-card">
+                <div class="lib-card-title">播客开场与嘉宾介绍</div>
+                <div class="lib-card-meta">280 字 · 约 1 分 30 秒 · 中文</div>
+              </div>
+            </div>
+            <div class="lib-dock">
+              <span class="dock-dark">＋ 新建</span>
+              <span>粘贴导入</span>
+              <span class="dock-amber">开始提词</span>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">晨雾文稿库 · 语义自然断行</span>
+          <h3>像翻开晨雾里的纸本笔记，安静写稿与备稿。</h3>
+          <p>告别机械定宽折行。语义断行引擎按句读与短语边界自然切分（单行不超过 14 个汉字或 26 个拉丁字符，西文绝不在词中折断），一眼扫过即是完整语意。</p>
+          <ul class="scene-points">
+            <li>根据目标语速自动估算自然口播时长，备稿心中有数。</li>
+            <li>仅在主动点击「粘贴导入」时读取剪贴板，启动应用绝不弹系统粘贴骚扰框。</li>
+            <li>本机加密落盘，可选开启个人私有 Apple iCloud 多机无缝同步。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section-block">
+      <div class="section-head">
+        <h2>把复杂留给本机芯片，把安静留给镜头前的你。</h2>
+        <p>没有花哨模板与社交动态，每一个细节都围绕「从容把话说完」打磨。</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M7 8v8M17 6v12M3 11v2M21 10v4"/></svg>
+          </span>
+          <h3>端侧离线语音跟读</h3>
+          <p>全程调用 iPhone 本地芯片离线识别语音，飞行模式下照常逐词推进。支持中英日等多语种识别、数字与汉字读音双向对齐，音频绝不离开设备。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>光学暗房与晨雾双主题</h3>
+          <p>文稿库随系统自动切换「晨雾暖白」与「暗房暖黑」，温润护眼；进入取景器恒定切换为暗房磨砂光学玻璃，高对比大字在强光背景下依然清晰锐利。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon coral" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>无水印原片直存与防丢保护</h3>
+          <p>支持 1080p 与 Pro 4K 无水印录制，支持 0 秒 / 3 秒 / 5 秒倒计时与前后镜头切换。即使相册未授权，原片也会加密保留在本地沙盒供一键导出，绝不丢片。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.8-3 8.3-7 9-4-.7-7-4.2-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <h3>100% 本地优先，零数据收集</h3>
+          <p>无需注册登录，无开发者服务器，不含任何第三方广告、统计或追踪 SDK。你的讲稿与录像只属于你自己的 iPhone 与个人 Apple iCloud。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-block">
+      <div class="section-head">
+        <h2>透明纯粹的方案，无免费试用自动扣费陷阱。</h2>
+        <p>免费版永久可用、不限字数、绝不加水印。需要进阶专业能力时，可按月或按年灵活订阅 Pro。</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-badge">免费版</span>
+          <div class="price-amount">¥0 <small>/ 永久免费</small></div>
+          <p class="price-sub">日常匀速口播开箱即用，无任何功能阉割水印。</p>
+          <ul class="price-list">
+            <li>零广告、零录制水印</li>
+            <li>不限文稿数量与单篇字数</li>
+            <li>语义自然断行与口播时长估算</li>
+            <li>1080p 内置相机匀速提词录像</li>
+            <li>独立正向大字提词板</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro 月度订阅</span>
+          <div class="price-amount">¥3 <small>/ 月</small></div>
+          <p class="price-sub">海外区 App Store $0.99 / 月 · 按月灵活使用，随时可停。</p>
+          <ul class="price-list">
+            <li>包含免费版全部权益</li>
+            <li>本机离线语音跟读（停顿悬停与重念回锁）</li>
+            <li>4K 无水印高清提词录像与贴镜微调</li>
+            <li>跨 App 画中画（PiP）全局悬浮提词</li>
+            <li>分光镜水平镜像、垂直翻转与蓝牙遥控</li>
+            <li>Apple iCloud 私有同步与 8 国界面语言</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro 年度订阅</span>
+          <div class="price-amount">¥18 <small>/ 年</small></div>
+          <p class="price-sub">海外区 App Store $4.99 / 年 · 长期创作者的高性价比之选。</p>
+          <ul class="price-list">
+            <li>解锁全部 Pro 专业功能</li>
+            <li>离线语音跟读 + 4K 贴镜无水印录像</li>
+            <li>跨 App 画中画悬浮 + 专业分光镜镜像</li>
+            <li>蓝牙键盘 / 翻页笔快捷键控制</li>
+            <li>同 Apple ID 下支持随时恢复购买</li>
+            <li>无诱导试用暗扣，到期前可随时取消</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pricing-note">
+        关于订阅：Pro 月度与年度订阅通过你的 Apple ID 账户结算并自动续订，各地区实际币种与价格以 App Store 购买确认页为准。应用不设“免费试用转自动扣费”陷阱；若不希望续订，请至少在当前计费周期结束前 24 小时前往「iOS 设置 → 你的姓名（Apple ID）→ 订阅」取消。详见 <a href="privacy.html">隐私政策</a>、<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准使用条款 (EULA)</a> 与 <a href="support.html">技术支持</a>。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>提词 · IrisCue</span>
+      <a href="index.html">首页</a>
+      <a href="support.html">技术支持</a>
+      <a href="privacy.html">隐私政策</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

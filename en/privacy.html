@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · IrisCue</title>
+  <meta name="description" content="IrisCue Privacy Policy: 100% local-first, on-device offline speech recognition, no user accounts, and zero third-party ad or tracking SDKs.">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">IrisCue</a>
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <details class="lang-menu">
+        <summary aria-label="Switch language">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          English
+        </summary>
+        <div class="lang-popover">
+          <a href="../privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="../zh-Hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="privacy.html" lang="en" hreflang="en" aria-current="page">English</a>
+          <a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Privacy Policy</span>
+      <h1>Your scripts and recordings stay on your device.</h1>
+      <p>Effective Date: December 25, 2026. This Privacy Policy applies to the IrisCue iOS application (“IrisCue” or “the App”) and its official support pages.</p>
+    </div>
+
+    <div class="summary-strip" aria-label="Privacy Summary">
+      <div class="summary-pill">
+        <strong>100% Local-First</strong>
+        <span>No user accounts and no developer servers. We collect and upload zero personal data.</span>
+      </div>
+      <div class="summary-pill">
+        <strong>On-Device Voice Recognition</strong>
+        <span>Voice follow runs offline on your iPhone’s local silicon. Audio never leaves your device.</span>
+      </div>
+      <div class="summary-pill">
+        <strong>Zero Ads &amp; Zero Tracking</strong>
+        <span>No third-party advertising, analytics, crash-reporting, or cross-app tracking SDKs.</span>
+      </div>
+    </div>
+
+    <section class="doc-section">
+      <h2>1. Zero Personal Data Collection</h2>
+      <p>IrisCue is a standalone client utility that runs locally on your iPhone. We operate no backend developer servers, require no sign-up or account login, and do not collect, transmit, store, sell, or share your personal identity, teleprompter scripts, microphone audio, recorded videos, or usage telemetry.</p>
+      <p>The App embeds zero third-party advertising networks, analytics SDKs, crash trackers, or profiling code, and never accesses the Identifier for Advertisers (IDFA).</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. On-Device Offline Speech Recognition</h2>
+      <p>When you use Offline Voice Follow, IrisCue uses Apple’s iOS Speech framework with on-device recognition strictly enforced (<code>requiresOnDeviceRecognition</code>).</p>
+      <p>Live microphone audio is matched against your script tokens in local memory in real time and discarded immediately. Audio and transcripts are never written to external servers or uploaded to us. If an offline speech model is not yet installed on your iPhone for a selected language, IrisCue smoothly falls back to local constant-speed scrolling rather than uploading audio to the cloud.</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. Video Storage, Clipboard &amp; Optional Apple iCloud Sync</h2>
+      <ul class="doc-list">
+        <li><strong>Videos Stay in Your Photos Library:</strong> Watermark-free videos recorded in the built-in viewfinder are saved directly to your iPhone’s system Photos library. If Photos add-only permission is unavailable when a take finishes, the recording is safely kept inside the App’s protected local sandbox so you can export it manually — never uploaded online.</li>
+        <li><strong>Local Scripts &amp; Personal Apple iCloud Sync:</strong> Scripts are stored inside the App’s local sandbox with strict file permissions. Only when you explicitly enable iCloud Sync does IrisCue sync your scripts through Apple’s private iCloud Key-Value Store (<code>NSUbiquitousKeyValueStore</code>) tied to your own Apple ID. Apple encrypts and hosts this data; the developer cannot access or read your iCloud storage.</li>
+        <li><strong>User-Initiated Clipboard Paste Only:</strong> IrisCue never silently reads your clipboard on launch or foregrounding. Clipboard text is accessed locally only at the moment you tap Paste to create a script.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. Device Permissions</h2>
+      <p>IrisCue requests the following optional iOS permissions solely when needed for local features. You can grant or revoke any permission anytime in iOS Settings → Privacy &amp; Security:</p>
+      <ul class="doc-list">
+        <li><strong>Camera:</strong> Used locally to preview and record watermark-free teleprompter videos.</li>
+        <li><strong>Microphone:</strong> Used locally to capture audio during video recording and offline voice-follow alignment.</li>
+        <li><strong>Speech Recognition:</strong> Used strictly on-device to align spoken words with your local script.</li>
+        <li><strong>Photos (Add Photos Only):</strong> Used solely to save finished recordings to your Photos library without reading existing photos.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. Deleting Your Data &amp; Full User Control</h2>
+      <p>You retain full control over your content at all times:</p>
+      <ul class="doc-list">
+        <li>You can delete individual scripts or all scripts directly inside the App’s Scripts library at any time. When iCloud Sync is enabled, deletions propagate to your personal iCloud Key-Value Store.</li>
+        <li>Uninstalling IrisCue immediately removes all scripts, temporary sandbox recovery files, and local preferences stored on that device.</li>
+        <li>Videos saved to the iOS Photos app remain under your control and can be deleted directly inside Photos.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>6. Subscriptions, Auto-Renewal &amp; Standard EULA</h2>
+      <p>IrisCue offers a transparent Free tier alongside optional Pro subscriptions:</p>
+      <ul class="doc-list">
+        <li><strong>Free Tier:</strong> Free forever with no ads, no watermarks, unlimited scripts and word count, and 1080p constant-speed recording.</li>
+        <li><strong>Pro Subscriptions:</strong> Available as Pro Monthly ($0.99/month reference price; ¥3/month in Mainland China) and Pro Annual ($4.99/year reference price; ¥18/year in Mainland China), with zero free-trial auto-charge traps. Exact local currency pricing is shown on Apple’s App Store purchase confirmation sheet.</li>
+        <li><strong>Billing &amp; Automatic Renewal:</strong> All purchases are processed directly by Apple via StoreKit; we never receive your credit card details or Apple ID billing credentials. Subscriptions automatically renew through your Apple ID account within 24 hours prior to the end of the current period unless auto-renew is turned off at least 24 hours before the period ends.</li>
+        <li><strong>Cancel Anytime &amp; Restore Purchases:</strong> Manage or cancel your subscription anytime in iOS Settings → [Your Name] → Subscriptions (uninstalling the App does not cancel an active subscription). Use Restore Purchases inside the App to sync active Pro entitlements on a new device under the same Apple ID.</li>
+        <li><strong>Terms of Use:</strong> Use of IrisCue and its subscriptions is governed by the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Licensed Application End User License Agreement (Standard EULA)</a>.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>7. Contact Us &amp; Policy Updates</h2>
+      <p>Any updates to this Privacy Policy will be posted on this page with a revised effective date. For privacy questions or support inquiries, contact us at <a href="mailto:support@bytetiao.com">support@bytetiao.com</a>.</p>
+      <p>Emails you choose to send us are used solely to reply to your inquiry. Please do not include passwords or sensitive private scripts in support emails; you may email us anytime to request deletion of prior support correspondence.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>IrisCue</span>
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

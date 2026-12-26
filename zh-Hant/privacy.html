@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隱私權政策 · 提詞 · IrisCue</title>
+  <meta name="description" content="提詞 · IrisCue 隱私權政策：100% 本機優先、端側離線語音辨識、無帳號體系、無第三方廣告與追蹤 SDK。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="主導覽">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">提詞 · IrisCue</a>
+      <a href="index.html">首頁</a>
+      <a href="support.html">技術支援</a>
+      <a href="privacy.html" aria-current="page">隱私權政策</a>
+      <details class="lang-menu">
+        <summary aria-label="切換語言">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          繁體中文
+        </summary>
+        <div class="lang-popover">
+          <a href="../privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="privacy.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
+          <a href="../en/privacy.html" lang="en" hreflang="en">English</a>
+          <a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>隱私權政策</span>
+      <h1>你的講稿與鏡頭，只留在你的裝置上。</h1>
+      <p>生效日期：2026 年 12 月 25 日。本政策適用於 iOS 應用程式「提詞」（英文名稱 IrisCue，以下簡稱「本應用」）及其官方支援頁面。</p>
+    </div>
+
+    <div class="summary-strip" aria-label="隱私承諾摘要">
+      <div class="summary-pill">
+        <strong>100% 本機優先</strong>
+        <span>無帳號體系、無開發者伺服器，不收集也不上傳任何個人資料。</span>
+      </div>
+      <div class="summary-pill">
+        <strong>端側離線語音辨識</strong>
+        <span>語音跟讀全程在 iPhone 本機晶片離線完成，音訊絕不離開裝置。</span>
+      </div>
+      <div class="summary-pill">
+        <strong>零廣告與零追蹤</strong>
+        <span>不含任何第三方廣告、統計分析或跨應用追蹤 SDK。</span>
+      </div>
+    </div>
+
+    <section class="doc-section">
+      <h2>1. 我們不收集任何個人資料</h2>
+      <p>本應用是一款完全執行在你裝置本機的原生提詞與錄影工具。我們未架設任何開發者業務伺服器，不設註冊登入或帳號體系，不會收集、上傳、儲存、出售或與第三方共享你的個人身分資訊、提詞文稿、錄音音訊、錄製影片或裝置使用行為。</p>
+      <p>本應用未整合任何第三方廣告 SDK、數據分析 SDK、當機回報 SDK 或跨應用追蹤程式碼，亦不存取裝置的廣告識別碼（IDFA）。</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. 端側離線語音辨識</h2>
+      <p>當你啟用「離線語音跟讀」功能時，本應用調用 iOS 系統語音辨識框架並強制開啟裝置端離線辨識模式（On-Device Speech Recognition）。</p>
+      <p>麥克風擷取的音訊串流僅在裝置本機記憶體中即時與當前文稿進行字詞進度比對，比對完成後即刻釋放，不會寫入磁碟，也不會傳送至開發者或任何外部伺服器。若當前文稿語種在系統中尚未下載離線語音套件，本應用會自動平滑切換為本機等速提詞，絕不靜默退回雲端上傳辨識。</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. 錄影儲存、剪貼簿與個人 iCloud 同步</h2>
+      <ul class="doc-list">
+        <li><strong>錄影原片僅存本機相簿：</strong>使用內建取景器錄製的無浮水印影片直接儲存至你授權的 iPhone 系統「照片」圖庫。若錄製完成時未開啟相簿寫入權限或系統寫入受阻，原片會以嚴格權限暫存於本應用本機沙盒目錄供你手動匯出，絕不上傳網路。</li>
+        <li><strong>本機文稿與可選 Apple iCloud 私有同步：</strong>你的提詞文稿預設儲存在裝置本機應用沙盒中。僅當你在系統及應用設定中開啟 iCloud 自動同步時，文稿才會透過 Apple 官方 iCloud 鍵值儲存（NSUbiquitousKeyValueStore）同步至你本人 Apple ID 名下的個人私有空間。該同步通道由 Apple 加密託管，開發者無權也無法讀取你的任何 iCloud 資料。</li>
+        <li><strong>剪貼簿按需讀取：</strong>本應用不會在啟動或切回前景時靜默讀取剪貼簿內容；僅當你主動點擊「貼上匯入」按鈕時，才在本機讀取一次文字用於建立新文稿。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. 系統權限說明</h2>
+      <p>本應用僅在你使用對應功能時按需請求以下 iOS 系統權限，你可隨時在「iOS 設定 → 隱私權與安全性」中檢視或撤回授權：</p>
+      <ul class="doc-list">
+        <li><strong>相機：</strong>用於內建取景器畫面預覽與無浮水印提詞影片錄製。</li>
+        <li><strong>麥克風：</strong>用於影片錄製收音及本機離線語音跟讀對齊。</li>
+        <li><strong>語音辨識：</strong>用於在裝置端離線將朗讀語音與本機文稿逐詞對齊。</li>
+        <li><strong>照片（僅加入照片）：</strong>用於將錄製完成的影片儲存至系統相簿，本應用不讀取你相簿中的既有照片或影片。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. 隨時刪除文稿與資料控制權</h2>
+      <p>你對自己的全部資料擁有完整控制權：</p>
+      <ul class="doc-list">
+        <li>你可隨時在應用「文稿」清單中刪除單篇或全部提詞文稿；若已開啟 iCloud 同步，刪除操作將同步清除個人 iCloud 私有儲存中的對應文稿記錄。</li>
+        <li>解除安裝本應用將立即徹底刪除裝置本機沙盒內的全部文稿、暫存復原檔案與本機偏好設定。</li>
+        <li>已儲存至系統「照片」圖庫的影片歸你本人所有，請直接在系統「照片」應用中管理或刪除。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>6. 訂閱方案、自動續訂與標準使用條款（EULA）</h2>
+      <p>本應用採用透明的「免費版 + Pro 純訂閱」模式：</p>
+      <ul class="doc-list">
+        <li><strong>免費版：</strong>永久免費，無廣告、無浮水印、不限文稿數量與字數，支援 1080p 等速提詞錄影。</li>
+        <li><strong>Pro 訂閱方案：</strong>提供按月訂閱（國際區參考價 $0.99/月，中國大陸區參考價 ¥3/月）與按年訂閱（國際區參考價 $4.99/年，中國大陸區參考價 ¥18/年）兩檔方案，無免費試用自動扣款陷阱。各地區實際結算幣別與價格以 Apple App Store 購買確認頁顯示為準。</li>
+        <li><strong>付款處理與自動續訂：</strong>所有應用內購買與訂閱結算均由 Apple 透過 StoreKit 處理，我們無法取得你的信用卡資訊或 Apple ID 付款憑證。訂閱會在當前計費週期結束前 24 小時內透過你的 Apple ID 帳戶自動續費，除非你至少提前 24 小時關閉自動續訂。</li>
+        <li><strong>隨時取消與恢復購買：</strong>你可隨時前往 iPhone「設定 → 你的姓名（Apple ID）→ 訂閱項目」管理或取消訂閱（解除安裝應用不會自動取消訂閱）。有效訂閱期內更換裝置可隨時在應用內點擊「恢復購買」同步權益。</li>
+        <li><strong>使用條款：</strong>本應用的下載、使用與訂閱服務適用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準最終使用者授權合約（Standard EULA）</a>。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>7. 聯絡我們與政策更新</h2>
+      <p>若本隱私權政策發生變更，我們將在本頁面更新生效日期與內容。如對隱私保護或資料處理有任何疑問，請透過公開支援信箱與我們聯繫：<a href="mailto:support@bytetiao.com">support@bytetiao.com</a>。</p>
+      <p>你主動寄送的支援郵件僅用於回覆與解決你的諮詢問題；請勿在郵件中附帶密碼或敏感私人內容，你亦可隨時來信請求刪除往來支援郵件。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>提詞 · IrisCue</span>
+      <a href="index.html">首頁</a>
+      <a href="support.html">技術支援</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用條款 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

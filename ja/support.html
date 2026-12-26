@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート＆よくある質問 · IrisCue</title>
+  <meta name="description" content="IrisCue ユーザーサポート：オフライン音声パックの準備、Dynamic Island 直下の目線テクニック、他アプリ上の PiP 表示、ハーフミラー反転、購入の復元と解約方法。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="メインナビゲーション">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">IrisCue</a>
+      <a href="index.html">概要</a>
+      <a href="support.html" aria-current="page">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <details class="lang-menu">
+        <summary aria-label="言語を切り替え">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          日本語
+        </summary>
+        <div class="lang-popover">
+          <a href="../support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="../zh-Hant/support.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="../en/support.html" lang="en" hreflang="en">English</a>
+          <a href="support.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>サポート＆よくある質問</span>
+      <h1>お困りですか？</h1>
+      <p>オフライン音声モデルのダウンロード方法、カメラ目線を保つコツ、アプリ横断 PiP フローティング、ハーフミラー機材での使い方、サブスクリプション管理についてまとめています。</p>
+    </div>
+
+    <div id="faq" class="faq-group">
+      <details class="faq-item" open>
+        <summary>1. オフライン音声追従が準備中になる場合、ローカル音声モデルを入れるには？</summary>
+        <div class="faq-body">
+          <p>プライバシーを守るため、IrisCue は常に iPhone 内部のオフライン音声認識のみを使用し、音声をクラウドへ送信しません。対象言語のオフラインモデルが端末にまだ入っていない場合は自動的に定速スクロールへ切り替わります。以下の手順で iOS のオフライン音声パックを有効にしてください：</p>
+          <ol>
+            <li>iPhone を Wi-Fi に接続します；</li>
+            <li><strong>「iOS 設定 → 一般 → キーボード」</strong>を開き、<strong>「音声入力を有効にする」</strong>をオンにした上で、<strong>「音声入力言語」</strong>から原稿の言語（日本語、英語、中国語など）にチェックを入れ、バックグラウンドでダウンロードが完了するまで数分待ちます；</li>
+            <li><strong>「iOS 設定 → プライバシーとセキュリティ」</strong>で、IrisCue に<strong>「マイク」</strong>と<strong>「音声認識」</strong>の両方が許可されていることを確認します；</li>
+            <li>IrisCue の撮影画面左下の <code>Aa</code> パネルを開き、駆動モードを<strong>「オフライン音声追従」</strong>に戻します（認識言語は原稿からの自動判定または手動指定が可能です）。</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>2. カメラ目線のコツ：原稿を読んでいる感を出さずに撮るには？</summary>
+        <div class="faq-body">
+          <p>視線の揺れは、原稿がレンズから離れすぎているか、1 行の横幅が広すぎることが原因で起こります。次の 3 点をお試しください：</p>
+          <ul>
+            <li><strong>適切なカメラ距離：</strong>iPhone を目の高さに合わせ、顔から約 0.5 m〜1.5 m 離してスタンドに固定します。</li>
+            <li><strong>レンズ直下＆横幅の絞り込み：</strong>撮影画面の <code>Aa</code> パネルでガラス窓を Dynamic Island のすぐ下に寄せ、横マージンを少し狭めることで黒目の左右移動を抑えられます。</li>
+            <li><strong>自然な間とアドリブ：</strong>音声追従中は、息継ぎやアドリブで原稿から外れてもアンバー色の待機状態で位置をキープします。噛んでしまった時は、前のフレーズの先頭から読み直せば滑らかに再ロックされます。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>3. PiP フローティング：配信アプリや会議、標準カメラの上に重ねて表示するには？</summary>
+        <div class="faq-body">
+          <ol>
+            <li>あらかじめ<strong>「iOS 設定 → 一般 → ピクチャ・イン・ピクチャ」</strong>で<strong>「ピクチャ・イン・ピクチャを自動的に開始」</strong>をオンにします；</li>
+            <li>IrisCue で原稿を選び、<strong>「フローティング / ボード」</strong>の<strong>「PiP フローティング」</strong>タブを開きます；</li>
+            <li><strong>「クロスアプリ PiP を開始」</strong>をタップしてからホーム画面へ戻り、ライブ配信アプリ、ビデオ会議、または iPhone 標準カメラを開きます；</li>
+            <li>最前面に浮いた小窓をフロントカメラのすぐ下へドラッグしたり、ピンチ操作でサイズ変更、一時停止・巻き戻し、画面端への一時収納が行えます。</li>
+          </ol>
+          <p>補足：配信アプリや通話アプリがシステムのマイク入力を排他的に使用している間は、iOS が通話・配信側の集音を優先するため、PiP 小窓は安定した定速スクロールで原稿を進めます。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>4. ハーフミラー反転と Bluetooth リモコン：物理プロンプター機材で使うには？</summary>
+        <div class="faq-body">
+          <p><strong>「フローティング / ボード」</strong>から<strong>「ボード」</strong>タブへ切り替えると、暗室ブラック背景と <code>48–96pt</code> の特大テキスト画面になります：</p>
+          <ul>
+            <li><strong>光学ミラー反転：</strong>45° ハーフミラー（ビームスプリッター）台に iPhone を置く際は、上部の<strong>「左右ミラー」</strong>をタップすると文字だけが反転し、ガラス反射越しに正しい向きで読めます（逆向き設置時は<strong>「上下反転」</strong>も併用可能）。上下の操作ボタンは反転しないためタッチ操作も快適です。</li>
+            <li><strong>Bluetooth リモコン操作：</strong>Bluetooth キーボードや HID 対応ページターナーを接続すると、<code>スペースキー</code> で再生/一時停止、<code>↑</code> / <code>↓</code> キーで行送り、<code>+</code> / <code>-</code> キーで速度調整が可能です。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>5. 撮影した動画が「写真」アプリに見当たらない時は？</summary>
+        <div class="faq-body">
+          <p>まず<strong>「iOS 設定 → プライバシーとセキュリティ → 写真」</strong>で IrisCue に写真の追加が許可されているかご確認ください。万一、撮影終了時に権限がオフだった場合でも録画データは破棄されず、アプリ内の暗号化されたローカルサンドボックスに安全に保持され、撮影画面上部の書き出しバナーからいつでも保存・共有できます。</p>
+        </div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>6. 購入の復元、および Pro サブスクリプションの確認・解約方法は？</summary>
+        <div class="faq-body">
+          <ul>
+            <li><strong>購入を復元：</strong>機種変更やアプリの再インストール後は、登録時と同じ Apple ID で App Store にサインインしていることを確認し、IrisCue の「設定」または Pro 画面の<strong>「購入を復元」</strong>をタップすると有効期間内の Pro 権限が同期されます。</li>
+            <li><strong>自動更新の解約：</strong>Pro プランは月額（$0.99/月、中国本土 ¥3/月）と年額（$4.99/年、中国本土 ¥18/年）の純粋なサブスクリプションで、無料トライアルからの意図しない自動課金はありません。次回更新を停止したい場合は、現在の請求期間が終了する 24 時間前までに iPhone の<strong>「設定 → [あなたの名前] → サブスクリプション → IrisCue」</strong>から<strong>「サブスクリプションをキャンセルする」</strong>を選択してください。アプリを削除しただけでは解約されません。</li>
+            <li><strong>規約とプライバシー：</strong><a href="privacy.html">プライバシーポリシー</a> および <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準利用規約 (EULA)</a> をご参照ください。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <section class="contact-card" aria-label="お問い合わせ">
+      <h2>サポートへのお問い合わせ</h2>
+      <p>解決しない場合は、お使いの iPhone の機種名、iOS バージョン、アプリのバージョン、および発生手順を添えてメールにてお気軽にお問い合わせください。</p>
+      <p>セキュリティ保護のため、メール本文にパスワードや機密性の高い原稿を含めないようお願いいたします。</p>
+      <p><a class="btn-secondary" href="mailto:support@bytetiao.com">support@bytetiao.com へメールを送る</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>IrisCue</span>
+      <a href="index.html">概要</a>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

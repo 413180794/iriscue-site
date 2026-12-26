@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー · IrisCue</title>
+  <meta name="description" content="IrisCue プライバシーポリシー：100% ローカルファースト、端末内オフライン音声認識、アカウント不要、広告・追跡 SDK ゼロ。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="メインナビゲーション">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">IrisCue</a>
+      <a href="index.html">概要</a>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html" aria-current="page">プライバシー</a>
+      <details class="lang-menu">
+        <summary aria-label="言語を切り替え">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          日本語
+        </summary>
+        <div class="lang-popover">
+          <a href="../privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="../zh-Hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="../en/privacy.html" lang="en" hreflang="en">English</a>
+          <a href="privacy.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>プライバシーポリシー</span>
+      <h1>あなたの原稿と映像は、あなたの端末だけに留まります。</h1>
+      <p>発効日：2026 年 12 月 25 日。本ポリシーは iOS アプリケーション「IrisCue」（以下「本アプリ」）および本公式サポートページに適用されます。</p>
+    </div>
+
+    <div class="summary-strip" aria-label="プライバシー概要">
+      <div class="summary-pill">
+        <strong>100% ローカルファースト</strong>
+        <span>アカウント登録なし・開発者サーバーなし。個人データの収集・送信は一切行いません。</span>
+      </div>
+      <div class="summary-pill">
+        <strong>端末内オフライン音声認識</strong>
+        <span>音声追従は iPhone 内のチップ上で完結し、音声が端末外へ出ることはありません。</span>
+      </div>
+      <div class="summary-pill">
+        <strong>広告・追跡 SDK ゼロ</strong>
+        <span>サードパーティ製の広告・アクセス解析・トラッキング SDK は一切含まれません。</span>
+      </div>
+    </div>
+
+    <section class="doc-section">
+      <h2>1. 個人データの収集を行いません</h2>
+      <p>本アプリはお使いの iPhone 上でローカルに動作するプロンプターおよび撮影ツールです。開発者によるバックエンドサーバーは存在せず、アカウント作成やログインも不要です。氏名・連絡先・原稿テキスト・マイク音声・録画ビデオ・利用状況データなどを収集、送信、保存、販売、または第三者と共有することは一切ありません。</p>
+      <p>また、第三者の広告ネットワーク、統計解析 SDK、クラッシュ収集 SDK、アプリ間トラッキングコードは一切組み込まれておらず、広告識別子（IDFA）にもアクセスしません。</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. 端末内オフライン音声認識</h2>
+      <p>「オフライン音声追従」機能では、Apple の iOS 音声認識フレームワークにおいてオンデバイス認識（<code>requiresOnDeviceRecognition</code>）を強制して動作します。</p>
+      <p>マイクから入力された音声ストリームは、端末のメモリ上でリアルタイムに原稿との位置照合にのみ使用され、照合後ただちに破棄されます。音声や認識テキストが外部サーバーへ送信されることはありません。対象言語のオフライン音声モデルが端末に未ダウンロードの場合は、クラウド送信へ切り替えることなく、ローカルの定速スクロールへ自動的に切り替わります。</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. 録画の保存、クリップボード、個人の Apple iCloud 同期</h2>
+      <ul class="doc-list">
+        <li><strong>録画は端末の「写真」アプリへ直接保存：</strong>内蔵ビューファインダーで撮影した透かしなし動画は、ユーザーが許可した iPhone の「写真」ライブラリに直接書き込まれます。写真への追加権限がオフの場合でも、動画は外部へ送信されずアプリ内の保護されたローカルサンドボックスに一時保持され、手動で書き出すことができます。</li>
+        <li><strong>ローカル保存と任意の個人用 Apple iCloud 同期：</strong>作成した原稿は厳格なファイル権限のもとで端末内のアプリサンドボックスに保存されます。ユーザーが設定で iCloud 同期を有効にした場合に限り、Apple 公式の iCloud キー値ストレージ（<code>NSUbiquitousKeyValueStore</code>）を通じてご自身の Apple ID のプライベート領域へ同期されます。通信と保管は Apple により暗号化され、開発者がアクセスすることはできません。</li>
+        <li><strong>ユーザー操作時のみのクリップボード読み取り：</strong>起動時や復帰時にクリップボードを勝手に読み取ることはありません。「ペースト」ボタンをタップした時のみ、新規原稿作成のため端末内でテキストを読み取ります。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. システム権限の利用目的</h2>
+      <p>本アプリは各機能の利用時に必要な権限のみを要求します。権限はいつでも「iOS 設定 → プライバシーとセキュリティ」から変更・解除できます：</p>
+      <ul class="doc-list">
+        <li><strong>カメラ：</strong>内蔵ビューファインダーのプレビューおよび透かしなし動画撮影のため。</li>
+        <li><strong>マイク：</strong>動画撮影時の録音および端末内オフライン音声追従のため。</li>
+        <li><strong>音声認識：</strong>端末内オフラインで発話と原稿の位置を照合するため。</li>
+        <li><strong>写真（写真の追加のみ）：</strong>撮影した動画を「写真」アプリへ保存するため（既存の写真・動画は読み取りません）。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. 原稿の削除とデータ管理権</h2>
+      <p>ユーザーはご自身のデータをいつでも自由に削除・管理できます：</p>
+      <ul class="doc-list">
+        <li>アプリ内の「原稿」一覧から、個別またはすべての原稿をいつでも削除できます。iCloud 同期を有効にしている場合、削除は個人の iCloud ストレージにも同期されます。</li>
+        <li>本アプリをアンインストールすると、端末のアプリサンドボックス内のすべての原稿、一時保護ファイル、設定データが即座に削除されます。</li>
+        <li>iOS の「写真」アプリに保存済みの動画は、「写真」アプリ上からいつでも管理・削除できます。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>6. サブスクリプション、自動更新、標準利用規約（EULA）</h2>
+      <p>本アプリは透明性の高い「無料プラン＋Pro サブスクリプション」モデルを採用しています：</p>
+      <ul class="doc-list">
+        <li><strong>無料プラン：</strong>期間制限なく無料、広告なし、透かしなし、原稿数・文字数無制限で 1080p 定速録画を利用できます。</li>
+        <li><strong>Pro サブスクリプション：</strong>月額プラン（参考価格 $0.99/月、中国本土 ¥3/月）および年額プラン（参考価格 $4.99/年、中国本土 ¥18/年）の 2 種類を提供しており、無料トライアルから自動的に課金される罠はありません。各地域の実際の通貨・請求額は App Store の購入確認画面に表示されます。</li>
+        <li><strong>決済と自動更新：</strong>すべての決済は Apple の StoreKit を通じて処理され、開発者がクレジットカード番号や請求情報を取得することはありません。サブスクリプションは現在の請求期間が終了する 24 時間前までに自動更新をオフにしない限り、Apple ID アカウントを通じて自動更新されます。</li>
+        <li><strong>解約と購入の復元：</strong>解約はいつでも iPhone の「設定 → [あなたの名前] → サブスクリプション」から行えます（アプリの削除だけでは解約されません）。機種変更や再インストール時は、同一 Apple ID でアプリ内の「購入を復元」をタップすると有効な権限を同期できます。</li>
+        <li><strong>利用規約：</strong>本アプリの利用およびサブスクリプションには <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準エンドユーザ使用許諾契約（Standard EULA）</a> が適用されます。</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>7. お問い合わせとポリシーの改定</h2>
+      <p>本ポリシーを改定する場合は、本ページにて発効日と内容を更新いたします。プライバシーやデータの取り扱いに関するご質問は、公開サポート窓口 <a href="mailto:support@bytetiao.com">support@bytetiao.com</a> までご連絡ください。</p>
+      <p>お送りいただいたサポートメールは回答・問題解決のみに使用いたします。メール本文にパスワードや機密性の高い原稿を記載しないようお願いいたします。また、過去のやり取りの削除をご希望の場合も同アドレスへご連絡ください。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>IrisCue</span>
+      <a href="index.html">概要</a>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

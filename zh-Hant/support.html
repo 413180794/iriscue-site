@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技術支援與常見問題 · 提詞 · IrisCue</title>
+  <meta name="description" content="提詞 · IrisCue 使用者支援：離線語音套件下載、動態島貼鏡技巧、PiP 跨 App 懸浮、分光鏡鏡像、恢復購買與取消訂閱指南。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="主導覽">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">提詞 · IrisCue</a>
+      <a href="index.html">首頁</a>
+      <a href="support.html" aria-current="page">技術支援</a>
+      <a href="privacy.html">隱私權政策</a>
+      <details class="lang-menu">
+        <summary aria-label="切換語言">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          繁體中文
+        </summary>
+        <div class="lang-popover">
+          <a href="../support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="support.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
+          <a href="../en/support.html" lang="en" hreflang="en">English</a>
+          <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>使用者支援與常見問題</span>
+      <h1>需要協助？</h1>
+      <p>這裡整理了離線語音套件準備、動態島貼鏡錄影、跨 App 子母畫面懸浮、分光鏡鏡像以及訂閱管理的快速操作指南。</p>
+    </div>
+
+    <div id="faq" class="faq-group">
+      <details class="faq-item" open>
+        <summary>1. 離線語音跟讀提示尚未就緒，如何下載本機語音套件？</summary>
+        <div class="faq-body">
+          <p>為了保護你的講稿隱私，「提詞」全程強制使用 iPhone 本機離線語音辨識，絕不將音訊上傳雲端。如果某語種首次開啟跟讀時提示離線辨識尚未就緒並自動切換為等速提詞，請按以下步驟讓 iOS 下載離線語音模型：</p>
+          <ol>
+            <li>將 iPhone 連接可用的 Wi-Fi 網路；</li>
+            <li>打開系統「設定 → 一般 → 鍵盤」，開啟「啟用聽寫」，並在「聽寫語言」中勾選你需要的文稿語言（如繁體中文、國語/粵語、英語、日語等），保持連網幾分鐘等待系統背景自動下載完成；</li>
+            <li>打開系統「設定 → 隱私權與安全性」，確認「麥克風」與「語音辨識」均已允許「提詞」存取；</li>
+            <li>回到應用取景器左下角點擊 <code>Aa</code> 調校面板，將驅動模式切回「離線語音跟讀」（辨識語種預設隨文稿自動匹配，也可在面板中手動指定）。</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>2. 動態島貼鏡技巧：怎樣拍出自然直視鏡頭的眼神？</summary>
+        <div class="faq-body">
+          <p>眼神飄忽通常是因為提詞窗離鏡頭太遠或單行文字過寬。建議採用以下三步設定：</p>
+          <ul>
+            <li><strong>保持合適機位距離：</strong>將 iPhone 固定在距離眼睛約 0.5 公尺至 1.5 公尺的支架上，使前置鏡頭與視線齊平。</li>
+            <li><strong>利用貼鏡與窄幅收攏：</strong>在取景器點擊 <code>Aa</code> 打開「光學提詞調校」，微調「貼鏡距離」使玻璃窗緊貼動態島下緣，並適當增大「窄幅視線收攏」，減少眼球左右擺動幅度。</li>
+            <li><strong>放心停頓與即興發揮：</strong>在語音跟讀模式下，換氣停頓或臨時脫稿插話時，提詞窗會自動進入琥珀呼吸懸停狀態；若某句卡詞，直接從上一句句首重唸，系統會自動平滑回鎖對齊。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>3. PiP 跨 App 懸浮：如何在直播、會議或系統相機上懸浮看詞？</summary>
+        <div class="faq-body">
+          <ol>
+            <li>先在系統「iOS 設定 → 一般 → 子母畫面」中確認已開啟「自動開啟子母畫面」；</li>
+            <li>在「提詞」文稿庫選取講稿，進入「懸浮 / 提詞板」並停留在「PiP 懸浮」分頁；</li>
+            <li>點擊「開啟跨 App 子母畫面懸浮」，隨後上滑返回主畫面，打開直播軟體、視訊會議應用或 iPhone 系統相機；</li>
+            <li>懸浮提詞小窗將自動置頂顯示，支援單指拖曳到靠近前置鏡頭處、雙指捏合調整大小、點擊暫停/倒退重唸，或滑向螢幕側邊臨時摺疊。</li>
+          </ol>
+          <p>提示：當第三方直播或通話應用獨佔系統麥克風錄音通道時，iOS 會優先保障宿主應用收音，此時懸浮窗將平穩以等速模式繼續滾動提詞。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>4. 分光鏡鏡像與藍牙遙控：如何搭配實體提詞器硬體使用？</summary>
+        <div class="faq-body">
+          <p>在「懸浮 / 提詞板」中切換至「提詞板」分頁，即可進入暗房純黑背景與 <code>48–96pt</code> 超大字舞台：</p>
+          <ul>
+            <li><strong>光學鏡像：</strong>將手機平放於 45° 光學分光鏡（Beamsplitter）托盤時，點擊頂部「水平鏡像」即可翻轉文字，經分光玻璃反射後正好還原為正向字；若裝置需要倒置擺放，可同時開啟「垂直翻轉」。頂部與底部控制按鈕不會隨之翻轉，方便隨時觸控。</li>
+            <li><strong>外接藍牙遙控：</strong>連接藍牙鍵盤或標準 HID 翻頁器後，可使用 <code>空白鍵</code> 播放/暫停，<code>↑</code> / <code>↓</code> 方向鍵逐行翻詞，<code>+</code> / <code>-</code> 鍵即時調節滾動速度。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>5. 剛錄完的影片在系統相簿裡沒找到怎麼辦？</summary>
+        <div class="faq-body">
+          <p>請先前往「iOS 設定 → 隱私權與安全性 → 照片」，確認已允許「提詞」加入照片。若拍攝完成時相簿權限未開啟或系統儲存受阻，應用絕不會刪除你的錄影，而是自動將無浮水印原片加密保留在應用本機沙盒中，並在取景器頂部顯示「匯出保留的原片」提示列，點擊即可透過系統分享選單儲存或匯出。</p>
+        </div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>6. 如何恢復購買、管理或取消 Pro 訂閱？</summary>
+        <div class="faq-body">
+          <ul>
+            <li><strong>恢復購買：</strong>更換新 iPhone 或重裝應用後，請確認系統 App Store 登入的是訂閱時使用的 Apple ID，打開應用「設定」或 Pro 訂閱頁點擊「恢復購買」，即可同步啟用有效訂閱期內的 Pro 權益。</li>
+            <li><strong>取消自動續訂：</strong>Pro 提供月度（$0.99/月，中國大陸區 ¥3/月）與年度（$4.99/年，中國大陸區 ¥18/年）兩種純訂閱方案，無免費試用自動扣款陷阱。若不想繼續續訂，請至少在當前計費週期結束前 24 小時打開 iPhone「設定 → 你的姓名（Apple ID）→ 訂閱項目」，選擇「提詞（IrisCue）」並點擊「取消訂閱」。解除安裝應用不會自動取消訂閱。</li>
+            <li><strong>條款與隱私：</strong>檢視 <a href="privacy.html">隱私權政策</a> 與 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準使用條款 (EULA)</a>。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <section class="contact-card" aria-label="聯絡支援">
+      <h2>聯絡技術支援</h2>
+      <p>如果以上說明未能解決你的問題，歡迎隨時寄信聯繫我們。建議在郵件中附上你的 iPhone 機型、iOS 系統版本、應用版本與問題發生步驟，以便快速排查。</p>
+      <p>為保護你的隱私，請勿在郵件中傳送 Apple ID 密碼或私人敏感文稿。</p>
+      <p><a class="btn-secondary" href="mailto:support@bytetiao.com">寄信至 support@bytetiao.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>提詞 · IrisCue</span>
+      <a href="index.html">首頁</a>
+      <a href="support.html">技術支援</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用條款 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

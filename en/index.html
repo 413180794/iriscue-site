@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IrisCue — Near-Lens &amp; Offline Voice-Follow Teleprompter</title>
+  <meta name="description" content="IrisCue — Native 3-in-1 teleprompter for iPhone. Near-lens watermark-free video recording, 100% offline on-device voice follow, cross-app PiP floating, and beamsplitter mirror board.">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">IrisCue</a>
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <details class="lang-menu">
+        <summary aria-label="Switch language">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          English
+        </summary>
+        <div class="lang-popover">
+          <a href="../index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="../zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="index.html" lang="en" hreflang="en" aria-current="page">English</a>
+          <a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main class="home">
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Designed for iPhone · Native iOS 17+ 3-in-1 Teleprompter</span>
+      <h1>Look into the lens. Words follow your voice.</h1>
+      <p>Calm as a quiet desk lamp. Near-lens Dynamic Island optical glass, on-device offline voice-follow scrolling, cross-app Picture-in-Picture floating, and a professional beamsplitter mirror board — zero servers, zero accounts, zero ads, zero watermarks.</p>
+      <div class="actions">
+        <a class="btn-primary" href="#modes">Explore the 3-in-1 Studio</a>
+        <a class="btn-secondary" href="#pricing">Free &amp; Pro Plans ›</a>
+      </div>
+    </div>
+    <p class="fine">Free forever with no ads, no watermarks, unlimited scripts and word count, and 1080p constant-speed recording.</p>
+
+    <section id="modes" class="stage-wrap" aria-label="Core Studio Modes">
+      <div class="scene-tabs" role="tablist" aria-label="Teleprompter Modes">
+        <button class="scene-tab" type="button" role="tab" aria-selected="true" data-scene="viewfinder">Near-Lens Voice Follow</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="pip">Cross-App PiP</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="board">Beamsplitter Board</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="library">Script Library</button>
+      </div>
+
+      <div class="scene-panel" data-scene="viewfinder" role="tabpanel">
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen darkroom">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="optical-glass" data-active-vstate="follow">
+                <span class="state-chip">Voice Follow</span>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">Welcome back, today we focus</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">on keeping natural </span><span class="tp-cursor">eye</span> contact,</div>
+                  <div class="tp-line-next">while your script waits as you breathe.</div>
+                </div>
+              </div>
+              <div class="vf-hud-row">
+                <span class="rec-badge"><span class="rec-dot"></span>REC 01:24</span>
+                <span class="res-badge">4K · 30</span>
+              </div>
+            </div>
+            <div class="vf-bottom">
+              <div class="mic-bars">
+                <span style="height:5px"></span><span style="height:10px"></span><span style="height:15px"></span><span style="height:18px"></span><span style="height:13px"></span><span style="height:16px"></span><span style="height:9px"></span><span style="height:6px"></span>
+              </div>
+              <div class="vf-controls">
+                <span class="vf-pill-btn">Aa</span>
+                <span class="shutter-ring"><span class="shutter-core"></span></span>
+                <span class="vf-pill-btn">↺</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">Viewfinder · Near-Lens Optical Glass</span>
+          <h3>Tucked right below the front camera for genuine eye contact.</h3>
+          <p>The frosted darkroom glass sits directly beneath the Dynamic Island and focuses on three crisp lines — spoken words gently dimmed, active word lit in jade, next phrase softly previewed — saving clean, watermark-free video straight to Photos.</p>
+          <ul class="scene-points">
+            <li>On-device offline speech alignment: works in Airplane Mode; audio never leaves your iPhone.</li>
+            <li>Ad-lib hover &amp; repeat relock: go off-script without losing your place, or repeat a line to smoothly relock.</li>
+            <li>Preview the four live voice-follow states below:</li>
+          </ul>
+          <div class="vstate-bar" role="group" aria-label="Preview voice-follow states">
+            <button class="vstate-btn" type="button" aria-pressed="true" data-vstate="follow" data-chip-label="Voice Follow">Voice Follow</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="hover" data-chip-label="Ad-lib Hover · Holding">Ad-lib Hover</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="relock" data-chip-label="Relocking Sentence">Repeat Relock</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="manual" data-chip-label="Manual Touch">Manual Touch</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="pip" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen pip-host-bg">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="pip-window">
+                <div class="pip-bar"><span>◉ IrisCue · PiP</span><span>⏸ · ↺</span></div>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">First, share the key takeaway,</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">staying sharp on </span><span class="tp-cursor">live</span> calls,</div>
+                  <div class="tp-line-next">pinned right near the top lens.</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <span class="pip-host-tag">System-Wide Picture-in-Picture</span>
+              <div class="pip-host-note">Float your darkroom script window above live-streaming apps, video meetings, or the native iOS Camera app.</div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">Cross-App · Picture-in-Picture Floating</span>
+          <h3>Read your script inside live streams, video calls, or native Camera.</h3>
+          <p>Powered by Apple’s native Picture-in-Picture pipeline, IrisCue renders real-time high-contrast teleprompter frames that float cleanly above any app.</p>
+          <ul class="scene-points">
+            <li>Drag near the front camera, pinch to resize, or tuck temporarily to the screen edge.</li>
+            <li>Play, pause, or step back directly from the floating window controls.</li>
+            <li>Continues voice follow when background mic is available, and glides smoothly at constant speed when a host call owns the mic.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="board" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen board-screen">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="board-toolbar">
+                <span class="board-chip">48–96pt Display</span>
+                <span class="board-chip">Bluetooth Remote</span>
+              </div>
+            </div>
+            <div class="board-stage">
+              When the studio lights come on,<br>speak at your own natural pace.
+            </div>
+            <div class="board-foot">Controls stay readable · Only the script stage flips optically</div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">Standalone Board · Beamsplitter Mirror</span>
+          <h3>Pure darkroom typography built for physical teleprompter rigs.</h3>
+          <p>Designed for studio distance reading and 45° optical beamsplitter glass. Enabling mirror mode flips only the script stage while keeping top and bottom controls upright and readable.</p>
+          <ul class="scene-points">
+            <li>One-tap horizontal mirror (for beamsplitter glass) and vertical flip (for inverted mounts).</li>
+            <li>Native Bluetooth keyboard &amp; HID page-turner support: Space to play/pause, Up/Down arrows to step lines, +/- to adjust speed.</li>
+            <li>Try the optical horizontal mirror preview below:</li>
+          </ul>
+          <div class="vstate-bar">
+            <button class="vstate-btn" type="button" aria-pressed="false" data-mirror-toggle>Toggle Horizontal Mirror</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="library" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen mist">
+            <div>
+              <div class="lib-head">
+                <strong>Scripts</strong>
+                <span class="lib-sync">iCloud Synced</span>
+              </div>
+              <div class="lib-clip">
+                Clipboard text ready to import
+                <small>Tap once to create a phrase-broken script</small>
+              </div>
+              <div class="lib-card active">
+                <div class="lib-card-title">Keynote Product Walkthrough</div>
+                <div class="lib-card-meta">480 words · ~3 min 20 sec · EN</div>
+              </div>
+              <div class="lib-card">
+                <div class="lib-card-title">Podcast Intro &amp; Guest Bio</div>
+                <div class="lib-card-meta">215 words · ~1 min 30 sec · EN</div>
+              </div>
+            </div>
+            <div class="lib-dock">
+              <span class="dock-dark">＋ New</span>
+              <span>Paste</span>
+              <span class="dock-amber">Prompt</span>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">Morning Mist Library · Semantic Line Breaking</span>
+          <h3>Warm paper calm for writing, rehearsing, and organizing scripts.</h3>
+          <p>No awkward mid-phrase wraps. Our semantic line breaker splits lines at punctuation and natural phrase boundaries (up to 26 Latin characters or 14 CJK characters per line, never splitting words) so every glance reads effortlessly.</p>
+          <ul class="scene-points">
+            <li>Live speaking duration estimates tailored to your target reading speed.</li>
+            <li>Zero paste-banner nagging on launch — clipboard text is read only when you explicitly tap Paste.</li>
+            <li>Encrypted local storage with optional private Apple iCloud sync across your devices.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section-block">
+      <div class="section-head">
+        <h2>On-device silicon handles the complexity. You keep the calm.</h2>
+        <p>No cluttered feeds, no account walls — every detail is crafted around delivering your lines naturally.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M7 8v8M17 6v12M3 11v2M21 10v4"/></svg>
+          </span>
+          <h3>100% Offline Voice Follow</h3>
+          <p>Speech recognition runs strictly on your iPhone’s local chip. Supports multilingual scripts and bidirectional numeral-to-spoken-number matching without sending audio over the network.</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>Morning Mist &amp; Optical Darkroom</h3>
+          <p>Your script library adapts smoothly between warm Morning Mist light mode and Darkroom warm black, while the camera viewfinder stays in a high-contrast optical darkroom palette.</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon coral" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>Clean 4K Recording &amp; Recovery Guard</h3>
+          <p>Record watermark-free 1080p or Pro 4K video with 0s / 3s / 5s countdowns. Even if Photos permission is off, recordings are safely preserved inside the local app sandbox for export.</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.8-3 8.3-7 9-4-.7-7-4.2-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <h3>Local-First &amp; Zero Data Collection</h3>
+          <p>No user accounts, no developer servers, and zero third-party advertising or analytics SDKs. Your scripts and recordings stay exclusively on your iPhone and personal Apple iCloud.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-block">
+      <div class="section-head">
+        <h2>Transparent plans. Zero free-trial auto-charge traps.</h2>
+        <p>The Free tier is yours forever with unlimited scripts and zero watermarks. Upgrade to Pro monthly or annually whenever you want studio-grade voice follow, 4K, and PiP.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-badge">Free</span>
+          <div class="price-amount">$0 <small>/ forever</small></div>
+          <p class="price-sub">Ready out of the box for clean constant-speed recording.</p>
+          <ul class="price-list">
+            <li>Zero ads and zero video watermarks</li>
+            <li>Unlimited scripts and unlimited word count</li>
+            <li>Semantic phrase line-breaking &amp; time estimate</li>
+            <li>1080p built-in camera teleprompter recording</li>
+            <li>Upright large-type teleprompter board</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro Monthly</span>
+          <div class="price-amount">$0.99 <small>/ month</small></div>
+          <p class="price-sub">¥3 / month in Mainland China App Store · Flexible month-to-month access.</p>
+          <ul class="price-list">
+            <li>Everything in Free</li>
+            <li>On-device offline voice follow (hover &amp; relock)</li>
+            <li>4K watermark-free recording &amp; near-lens tuning</li>
+            <li>Cross-app Picture-in-Picture (PiP) floating</li>
+            <li>Beamsplitter horizontal/vertical mirror &amp; remote</li>
+            <li>Private Apple iCloud sync &amp; 8 UI languages</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro Annual</span>
+          <div class="price-amount">$4.99 <small>/ year</small></div>
+          <p class="price-sub">¥18 / year in Mainland China App Store · Best value for regular creators.</p>
+          <ul class="price-list">
+            <li>Full access to all Pro studio features</li>
+            <li>Offline voice follow + 4K near-lens recording</li>
+            <li>Cross-app PiP floating + beamsplitter mirror</li>
+            <li>Bluetooth keyboard &amp; page-turner shortcuts</li>
+            <li>Instant Restore Purchases across your Apple ID</li>
+            <li>No trial auto-charge traps; cancel anytime</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pricing-note">
+        About subscriptions: Pro Monthly and Pro Annual subscriptions are billed through your Apple ID account and renew automatically unless canceled at least 24 hours before the end of the current billing period. Local currency pricing is displayed on Apple’s App Store confirmation sheet. There are no free-trial auto-charge traps; manage or cancel anytime in iOS Settings → [Your Name] → Subscriptions. See <a href="privacy.html">Privacy Policy</a>, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard Terms of Use (EULA)</a>, and <a href="support.html">Support</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>IrisCue</span>
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>

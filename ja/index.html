@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IrisCue — レンズ直下＆完全オフライン音声追従テレプロンプター</title>
+  <meta name="description" content="IrisCue — iPhone 専用 3-in-1 ネイティブプロンプター。Dynamic Island 直下の透かしなし録画、端末内オフライン音声追従、他アプリ上の PiP フローティング、ハーフミラー対応ボード。">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../iriscue.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="メインナビゲーション">
+      <a class="brand" href="index.html"><img src="../icon.png" width="30" height="30" alt="">IrisCue</a>
+      <a href="index.html" aria-current="page">概要</a>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <details class="lang-menu">
+        <summary aria-label="言語を切り替え">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+          日本語
+        </summary>
+        <div class="lang-popover">
+          <a href="../index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="../zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+          <a href="../en/index.html" lang="en" hreflang="en">English</a>
+          <a href="index.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main class="home">
+    <div class="intro">
+      <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>iPhone 専用設計 · iOS 17+ ネイティブ 3-in-1 プロンプター</span>
+      <h1>レンズを見つめるだけ。声に寄り添うプロンプター。</h1>
+      <p>静かなデスクランプのように。Dynamic Island 直下の光学ガラス風プロンプター、完全オフラインの端末内音声追従、アプリをまたぐピクチャ・イン・ピクチャ（PiP）、本格的なハーフミラー対応ボード——サーバーなし・アカウント不要・広告なし・透かしなし。</p>
+      <div class="actions">
+        <a class="btn-primary" href="#modes">3-in-1 機能を見る</a>
+        <a class="btn-secondary" href="#pricing">無料・Pro プラン詳細 ›</a>
+      </div>
+    </div>
+    <p class="fine">無料プランは期間制限なし・広告なし・透かしなし・原稿数や文字数も無制限で、1080p 定速プロンプター録画に対応。</p>
+
+    <section id="modes" class="stage-wrap" aria-label="主要モードのプレビュー">
+      <div class="scene-tabs" role="tablist" aria-label="プロンプターモード切替">
+        <button class="scene-tab" type="button" role="tab" aria-selected="true" data-scene="viewfinder">レンズ直下・音声追従</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="pip">他アプリ PiP 表示</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="board">ミラー対応ボード</button>
+        <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="library">原稿ライブラリ</button>
+      </div>
+
+      <div class="scene-panel" data-scene="viewfinder" role="tabpanel">
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen darkroom">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="optical-glass" data-active-vstate="follow">
+                <span class="state-chip">音声追従</span>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">こんにちは、今日はひとつだけ、</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">レンズを見て自然に</span><span class="tp-cursor">話</span>すコツを、</div>
+                  <div class="tp-line-next">一息つく間も原稿は静かに待ちます。</div>
+                </div>
+              </div>
+              <div class="vf-hud-row">
+                <span class="rec-badge"><span class="rec-dot"></span>REC 01:24</span>
+                <span class="res-badge">4K · 30</span>
+              </div>
+            </div>
+            <div class="vf-bottom">
+              <div class="mic-bars">
+                <span style="height:5px"></span><span style="height:10px"></span><span style="height:15px"></span><span style="height:18px"></span><span style="height:13px"></span><span style="height:16px"></span><span style="height:9px"></span><span style="height:6px"></span>
+              </div>
+              <div class="vf-controls">
+                <span class="vf-pill-btn">Aa</span>
+                <span class="shutter-ring"><span class="shutter-core"></span></span>
+                <span class="vf-pill-btn">↺</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">ビューファインダー · レンズ直下ガラス</span>
+          <h3>フロントカメラのすぐ下に表示し、自然なカメラ目線へ。</h3>
+          <p>Dynamic Island の直下にすりガラス調の 3 行ウィンドウを配置。読み終えた行は控えめに、現在読んでいる文字は翡翠色でハイライトし、透かし（ウォーターマーク）なしの映像を「写真」アプリへ直接保存します。</p>
+          <ul class="scene-points">
+            <li>端末内オフライン音声認識：機内モードでも動作し、音声データは外部へ一切送信されません。</li>
+            <li>アドリブ待機＆言い直し再ロック：脱線しても位置を保ち、前の文頭から言い直すと滑らかに戻ります。</li>
+            <li>4 つの音声追従ステータスをプレビュー：</li>
+          </ul>
+          <div class="vstate-bar" role="group" aria-label="音声追従状態プレビュー">
+            <button class="vstate-btn" type="button" aria-pressed="true" data-vstate="follow" data-chip-label="音声追従">音声追従</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="hover" data-chip-label="待機中 · アドリブ保持">アドリブ待機</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="relock" data-chip-label="再ロック中">言い直し復帰</button>
+            <button class="vstate-btn" type="button" aria-pressed="false" data-vstate="manual" data-chip-label="手動スクロール">手動操作</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="pip" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen pip-host-bg">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="pip-window">
+                <div class="pip-bar"><span>◉ IrisCue · PiP</span><span>⏸ · ↺</span></div>
+                <div class="tp-lines">
+                  <div class="tp-line-prev">まずは結論からお伝えします、</div>
+                  <div class="tp-line-cur"><span class="tp-spoken">配信や会議中でも</span><span class="tp-cursor">目</span>線を保ち、</div>
+                  <div class="tp-line-next">カメラ近くに自由に配置できます。</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <span class="pip-host-tag">アプリ横断ピクチャ・イン・ピクチャ</span>
+              <div class="pip-host-note">ライブ配信アプリ、オンライン会議、iPhone 標準カメラの上に高コントラストな原稿小窓を重ねて表示。</div>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">クロスアプリ · PiP フローティング</span>
+          <h3>ライブ配信やビデオ会議、標準カメラの上にも原稿を。</h3>
+          <p>iOS ネイティブのピクチャ・イン・ピクチャ描画パイプラインにより、どのアプリに切り替えても読みやすい暗室トーンの原稿ウィンドウを最前面に保ちます。</p>
+          <ul class="scene-points">
+            <li>カメラ付近へのドラッグ移動、ピンチ拡大縮小、画面端への一時収納に対応。</li>
+            <li>フローティング小窓から再生・一時停止・巻き戻しを直接操作可能。</li>
+            <li>バックグラウンド音声が利用可能な場面では音声追従を継続し、通話アプリがマイクを専有する際は滑らかな定速スクロールで補助します。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="board" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen board-screen">
+            <div>
+              <div class="dynamic-island"></div>
+              <div class="board-toolbar">
+                <span class="board-chip">48–96pt 大文字</span>
+                <span class="board-chip">Bluetooth リモコン</span>
+              </div>
+            </div>
+            <div class="board-stage">
+              ライトが灯ったら、<br>自分の呼吸で話し始めよう。
+            </div>
+            <div class="board-foot">操作ボタンは正立のまま · 原稿エリアだけを光学反転</div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">専用ボード · ハーフミラー反転モード</span>
+          <h3>暗室ブラックと特大フォントで、本格プロンプター機材に対応。</h3>
+          <p>離れた位置からのスピーチや 45° ハーフミラー（ビームスプリッター）機材向けに設計。ミラー反転時も上下の操作バーは正立したままで迷わず操作できます。</p>
+          <ul class="scene-points">
+            <li>ワンタップで左右反転（ハーフミラー反射用）および上下反転に対応。</li>
+            <li>Bluetooth キーボードや HID ページターナーに対応（スペースで再生/停止、上下キーで行移動、+/- で速度調整）。</li>
+            <li>下のボタンで左右反転プレビューをお試しいただけます：</li>
+          </ul>
+          <div class="vstate-bar">
+            <button class="vstate-btn" type="button" aria-pressed="false" data-mirror-toggle>左右ミラー反転をプレビュー</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene-panel" data-scene="library" role="tabpanel" hidden>
+        <div class="phone-frame" aria-hidden="true">
+          <div class="phone-screen mist">
+            <div>
+              <div class="lib-head">
+                <strong>原稿</strong>
+                <span class="lib-sync">iCloud 同期済み</span>
+              </div>
+              <div class="lib-clip">
+                クリップボードにテキストがあります
+                <small>ワンタップで取り込み・意味の区切りで改行</small>
+              </div>
+              <div class="lib-card active">
+                <div class="lib-card-title">新製品紹介ビデオ台本</div>
+                <div class="lib-card-meta">620 文字 · 約 3 分 20 秒 · JA</div>
+              </div>
+              <div class="lib-card">
+                <div class="lib-card-title">ポッドキャスト導入トーク</div>
+                <div class="lib-card-meta">280 文字 · 約 1 分 30 秒 · JA</div>
+              </div>
+            </div>
+            <div class="lib-dock">
+              <span class="dock-dark">＋ 新規</span>
+              <span>ペースト</span>
+              <span class="dock-amber">プロンプト開始</span>
+            </div>
+          </div>
+        </div>
+        <div class="scene-copy">
+          <span class="scene-kicker">朝霧の原稿ライブラリ · 意味単位の改行</span>
+          <h3>紙のノートを開くような静けさで、台本を準備。</h3>
+          <p>機械的な折り返しではなく、句読点やフレーズの区切りに合わせて自然に改行（1 行あたり全角 14 文字 / 英数字 26 文字以内、英単語の途中分割なし）。ひと目で意味が頭に入ります。</p>
+          <ul class="scene-points">
+            <li>話すスピードに応じた読み上げ目安時間を自動算出。</li>
+            <li>起動時の不要なペースト確認ポップアップなし——「ペースト」を押した時だけクリップボードを読み取ります。</li>
+            <li>端末内の安全な暗号化保存に加え、個人の Apple iCloud によるデバイス間同期も選択可能。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section-block">
+      <div class="section-head">
+        <h2>複雑な処理は端末チップに任せて、カメラの前では落ち着いて話すだけ。</h2>
+        <p>余計な SNS タイムラインや派手な装飾を省き、「自分の言葉で話し切る」ことだけに集中しました。</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M7 8v8M17 6v12M3 11v2M21 10v4"/></svg>
+          </span>
+          <h3>端末内オフライン音声追従</h3>
+          <p>iPhone 内部のオンデバイス音声認識エンジンを使用。ひらがな・カタカナ正規化や多言語台本に対応し、音声データが外部サーバーへ送られることはありません。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>朝霧ライト＆暗室ダークテーマ</h3>
+          <p>原稿ライブラリはシステムのライト/ダークモードに合わせて目に優しい暖色トーンで切り替わり、撮影画面では常に高コントラストな暗室光学ガラス表示を保ちます。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon coral" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>透かしなし 4K 録画＆データ保護</h3>
+          <p>1080p および Pro 4K の透かしなし録画、0 秒 / 3 秒 / 5 秒カウントダウンに対応。万一「写真」への保存権限がオフでも、アプリ内サンドボックスに安全に保護され書き出せます。</p>
+        </article>
+        <article class="bento-card">
+          <span class="bento-icon jade" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.8-3 8.3-7 9-4-.7-7-4.2-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <h3>100% ローカルファースト・収集ゼロ</h3>
+          <p>アカウント登録不要、開発者サーバーなし、サードパーティの広告・解析・追跡 SDK も一切不使用。原稿と映像はあなたの iPhone と個人の Apple iCloud だけに留まります。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-block">
+      <div class="section-head">
+        <h2>シンプルで誠実な料金プラン。無料トライアル自動課金の罠はありません。</h2>
+        <p>無料プランは期間制限なし・文字数無制限・透かしなし。高度なプロ機能が必要な時だけ、月額または年額の Pro サブスクリプションを選べます。</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-badge">無料プラン</span>
+          <div class="price-amount">$0 <small>/ ずっと無料</small></div>
+          <p class="price-sub">定速スクロールでの日常的な撮影・スピーチにそのまま使えます。</p>
+          <ul class="price-list">
+            <li>広告ゼロ・動画の透かし（ロゴ）ゼロ</li>
+            <li>原稿数・文字数ともに無制限</li>
+            <li>意味の区切りでの自然改行と時間目安</li>
+            <li>1080p 内蔵カメラ定速プロンプター録画</li>
+            <li>正立表示の大文字プロンプターボード</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro 月額プラン</span>
+          <div class="price-amount">$0.99 <small>/ 月</small></div>
+          <p class="price-sub">各地域の App Store 通貨に準拠（中国本土 ¥3 / 月）・必要な月だけ柔軟に利用。</p>
+          <ul class="price-list">
+            <li>無料プランのすべての機能</li>
+            <li>端末内オフライン音声追従（待機・再ロック）</li>
+            <li>4K 透かしなし高画質録画＆レンズ位置微調整</li>
+            <li>他アプリ上の PiP フローティング表示</li>
+            <li>ハーフミラー左右/上下反転＆Bluetooth 操作</li>
+            <li>Apple iCloud 個人同期＆8 言語 UI 対応</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <span class="price-badge pro">Pro 年額プラン</span>
+          <div class="price-amount">$4.99 <small>/ 年</small></div>
+          <p class="price-sub">各地域の App Store 通貨に準拠（中国本土 ¥18 / 年）・継続利用にお得な年額プラン。</p>
+          <ul class="price-list">
+            <li>すべての Pro スタジオ機能を利用可能</li>
+            <li>オフライン音声追従＋4K レンズ直下録画</li>
+            <li>アプリ横断 PiP＋ハーフミラー光学反転</li>
+            <li>Bluetooth キーボード・ページターナー対応</li>
+            <li>同一 Apple ID での「購入を復元」にいつでも対応</li>
+            <li>無料体験からの不意打ち課金なし・いつでも解約可</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pricing-note">
+        サブスクリプションについて：Pro 月額プランおよび年額プランは Apple ID アカウントを通じて決済され、現在の期間が終了する 24 時間前までにキャンセルしない限り自動更新されます。実際の現地通貨価格は App Store の購入確認画面に表示されます。無料トライアル終了後の意図しない自動課金トラップは設けていません。解約は「iOS 設定 → [あなたの名前] → サブスクリプション」からいつでも行えます。詳細は <a href="privacy.html">プライバシーポリシー</a>、<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準利用規約 (EULA)</a>、<a href="support.html">サポート</a> をご確認ください。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>IrisCue</span>
+      <a href="index.html">概要</a>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシー</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約 (EULA)</a>
+      <a class="footer-mail" href="mailto:support@bytetiao.com">support@bytetiao.com</a>
+    </div>
+  </footer>
+</body>
+</html>
